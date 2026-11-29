@@ -1,0 +1,15 @@
+[SddmGreeterTheme]
+Name=SDDM Custom
+Description=Tema SDDM Qt6 personalizado con 11 fondos animados (video MP4 y GIF), fuentes propias y selector de presets.
+Author=Sebas-Ayala
+License=GPL-3.0-or-later
+Type=sddm-theme
+Version=1.0
+ConfigFile=Themes/wall_5.conf
+Screenshot=previews/wall_5.png
+MainScript=Main.qml
+TranslationsDirectory=translations
+Email=
+Theme-Id=sddm-custom
+Theme-API=2.0
+QtVersion=6
